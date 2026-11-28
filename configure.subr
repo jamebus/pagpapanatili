@@ -23,11 +23,11 @@ export GUM_INPUT_WIDTH GUM_INPUT_PROMPT_FOREGROUND GUM_INPUT_PROMPT_BOLD \
 
 # shellcheck disable=SC2154
 messages_dir="${share_dir}/messages"
-example_repository_config_file="${share_dir}/examples/repository.yaml"
+example_repository_config_file="${share_dir}/assets/repository.yaml"
 target_repository_config_file="${user_config_profiles_dir}/repository.yaml"
-example_ayusin_backup_home_task_file="${share_dir}/examples/ayusin-backup-home-task"
+example_ayusin_backup_home_task_file="${share_dir}/assets/ayusin-backup-home-task"
 target_ayusin_backup_home_task_file="${ayusin_user_config_dir}/tasks.d/zzz-pagpapanatili-backup-home"
-example_ayusin_prune_task_file="${share_dir}/examples/ayusin-prune-task"
+example_ayusin_prune_task_file="${share_dir}/assets/ayusin-prune-task"
 target_ayusin_prune_task_file="${ayusin_user_config_dir}/tasks.d/zzz-pagpapanatili-prune"
 
 terminal_width() {
