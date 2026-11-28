@@ -12,7 +12,8 @@ task_description='Prune pagpapanatili repository'
 task_start
 task_lastrun_days 30 || task_skip
 
-$DRYRUN pag prune || task_fail
+$DRYRUN pag prune                          || task_fail
+$DRYRUN restic cache --cleanup --max-age=0 || task_fail
 
 task_update_lastrun
 task_end
